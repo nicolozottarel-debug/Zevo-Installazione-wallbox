@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0A1628">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="description" content="Zevo installa wallbox per auto elettriche in modo professionale e certificato. Privati, condomini e aziende. Sopralluogo gratuito, installazione in giornata.">
+    <meta name="keywords" content="installazione wallbox, wallbox casa, ricarica auto elettrica, wallbox condominio, wallbox azienda, installatore wallbox certificato">
+    <meta property="og:title" content="Zevo | Installazione Wallbox per Auto Elettriche">
+    <meta property="og:description" content="Specialisti nell'installazione di wallbox. Sopralluogo gratuito, preventivo chiaro, installazione in giornata.">
+    <meta property="og:type" content="website">
+    <title>Zevo | Installazione Professionale Wallbox per Auto Elettriche</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Zevo",
+      "description": "Installazione professionale di wallbox per auto elettriche. Privati, condomini e aziende.",
+      "telephone": "+393284177952",
+      "address": { "@type": "PostalAddress", "addressCountry": "IT" },
+      "serviceArea": { "@type": "Country", "name": "Italia" }
+    }
+    </script>
+
+    <style>
+        /* ============================================================
+           RESET & VARIABILI
+        ============================================================ */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --white:      #FFFFFF;
+            --off-white:  #F4F6FB;
+            --navy:       #0A1628;
+            --navy-mid:   #1A3A6B;
+            --text:       #0A1628;
+            --muted:      #5C6E87;
+            --border:     #DDE4F0;
+            --shadow:     rgba(10, 22, 40, 0.07);
+            --shadow-md:  rgba(10, 22, 40, 0.12);
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--white);
+            color: var(--text);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* ============================================================
+           TIPOGRAFIA
+        ============================================================ */
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.1;
+        }
+        h1 {
+            font-size: clamp(2.4rem, 5vw, 3.9rem);
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+        h2 {
+            font-size: clamp(1.85rem, 3.2vw, 2.7rem);
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+        h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+        p { color: var(--muted); line-height: 1.78; }
+
+        /* ============================================================
+           LAYOUT
+        ============================================================ */
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+        section { padding: 108px 0; }
+        @media (max-width: 768px) { section { padding: 72px 0; } }
+
+        /* ============================================================
+           ELEMENTI COMUNI
+        ============================================================ */
+
+        /* Eyebrow label */
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--navy-mid);
+            margin-bottom: 18px;
+        }
+        .eyebrow::before {
+            content: '';
+            display: block;
+            width: 28px;
+            height: 1.5px;
+            background: var(--navy-mid);
+            flex-shrink: 0;
+        }
+        .eyebrow.centered {
+            display: flex;
+            justify-content: center;
+        }
+        .eyebrow.centered::before { display: none; }
+
+        /* Header di sezione */
+        .section-head {
+            margin-bottom: 64px;
+        }
+        .section-head.center {
+            text-align: center;
+        }
+        .section-head h2 { color: var(--text); margin-bottom: 16px; }
+        .section-head p { max-width: 520px; font-size: 1.03rem; }
+        .section-head.center p { margin: 0 auto; }
+
+        /* ============================================================
+           PULSANTI
+        ============================================================ */
+
+        /* CTA principale — sfondo navy */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--navy);
+            color: #FFFFFF;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 15px 30px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            letter-spacing: 0.015em;
+            transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+            white-space: nowrap;
+        }
+        .btn:hover {
+            background: #122040;
+            box-shadow: 0 6px 28px var(--shadow-md);
+            transform: translateY(-1px);
+        }
+        .btn .wa-dot {
+            width: 8px; height: 8px;
+            background: #25D366;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        .btn.lg {
+            font-size: 1rem;
+            padding: 18px 40px;
+        }
+
+        /* CTA secondaria — outline */
+        .btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: transparent;
+            color: var(--navy);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 13px 24px;
+            border-radius: 4px;
+            border: 1.5px solid var(--border);
+            cursor: pointer;
+            letter-spacing: 0.01em;
+            transition: border-color 0.2s, background 0.2s;
+            white-space: nowrap;
+        }
+        .btn-ghost:hover {
+            border-color: var(--navy);
+            background: rgba(10, 22, 40, 0.03);
+        }
+        .btn-ghost .wa-dot {
+            width: 7px; height: 7px;
+            background: #25D366;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        /* Variante bianca (su sfondo scuro) */
+        .btn.white {
+            background: #FFFFFF;
+            color: var(--navy);
+        }
+        .btn.white:hover {
+            background: #eef2ff;
+            box-shadow: 0 6px 28px rgba(255,255,255,0.15);
+        }
+
+        /* ============================================================
+           NAV
+        ============================================================ */
+        .nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 200;
+            padding: 20px 0;
+            background: rgba(255,255,255,0);
+            border-bottom: 1px solid transparent;
+            transition: background 0.3s, padding 0.3s, border-color 0.3s, box-shadow 0.3s;
+        }
+        .nav.scrolled {
+            background: rgba(255,255,255,0.97);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 13px 0;
+            border-color: var(--border);
+            box-shadow: 0 1px 18px var(--shadow);
+        }
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--navy);
+        }
+        .logo span { color: var(--navy-mid); }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 34px;
+            list-style: none;
+        }
+        .nav-links a {
+            font-size: 0.84rem;
+            font-weight: 500;
+            color: var(--muted);
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--navy); }
+
+        @media (max-width: 860px) { .nav-links { display: none; } }
+
+        /* ============================================================
+           FLOATING WHATSAPP
+        ============================================================ */
+        .float-wa {
+            position: fixed;
+            bottom: 26px; right: 26px;
+            z-index: 199;
+            width: 54px; height: 54px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 22px rgba(37,211,102,0.38);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .float-wa:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 36px rgba(37,211,102,0.48);
+        }
+        .float-tip {
+            position: absolute;
+            right: 64px;
+            background: var(--navy);
+            color: #fff;
+            font-size: 0.74rem;
+            font-weight: 600;
+            padding: 7px 12px;
+            border-radius: 4px;
+            white-space: nowrap;
+            letter-spacing: 0.01em;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s;
+        }
+        .float-tip::after {
+            content: '';
+            position: absolute;
+            left: 100%; top: 50%;
+            transform: translateY(-50%);
+            border: 5px solid transparent;
+            border-left-color: var(--navy);
+        }
+        .float-wa:hover .float-tip { opacity: 1; }
+
+        /* ============================================================
+           SEZIONE 1 — HERO
+        ============================================================ */
+        .hero {
+            background: var(--white);
+            padding-top: 90px;
+            overflow: hidden;
+        }
+        .hero-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 72px;
+            align-items: center;
+            min-height: calc(100vh - 90px);
+            padding: 60px 0 80px;
+        }
+        .hero-text h1 {
+            color: var(--text);
+            margin-bottom: 24px;
+        }
+        .hero-text h1 em {
+            font-style: italic;
+            color: var(--navy-mid);
+        }
+        .hero-text > p {
+            font-size: clamp(1rem, 1.5vw, 1.08rem);
+            margin-bottom: 40px;
+            max-width: 430px;
+        }
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 56px;
+        }
+        .hero-link {
+            font-size: 0.84rem;
+            font-weight: 500;
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s, gap 0.2s;
+        }
+        .hero-link:hover { color: var(--navy); gap: 10px; }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            padding-top: 36px;
+            border-top: 1px solid var(--border);
+        }
+        .stat strong {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--navy);
+            letter-spacing: -0.03em;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        .stat span {
+            font-size: 0.74rem;
+            color: var(--muted);
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        /* Hero image */
+        .hero-visual {
+            position: relative;
+        }
+        .hero-visual img {
+            width: 100%;
+            height: 620px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 4px;
+            display: block;
+        }
+        /* Caption discreta sull'immagine */
+        .hero-img-tag {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(255,255,255,0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .hero-img-tag .dot {
+            width: 8px; height: 8px;
+            background: #25D366;
+            border-radius: 50%;
+            animation: pulse-dot 2s ease-in-out infinite;
+            flex-shrink: 0;
+        }
+        @keyframes pulse-dot {
+            0%,100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(0.85); }
+        }
+        .hero-img-tag span {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--navy);
+            letter-spacing: 0.01em;
+        }
+
+        @media (max-width: 900px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+                gap: 48px;
+                padding: 56px 0 64px;
+                min-height: auto;
+            }
+            .hero-visual img { height: 56vw; min-height: 260px; max-height: 420px; }
+        }
+
+        /* ============================================================
+           SEZIONE 2 — IL PROBLEMA
+        ============================================================ */
+        .problema { background: var(--off-white); }
+
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .pain-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 36px 28px;
+            transition: box-shadow 0.25s, transform 0.25s;
+        }
+        .pain-card:hover {
+            box-shadow: 0 8px 36px var(--shadow);
+            transform: translateY(-3px);
+        }
+        .pain-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.6rem;
+            font-weight: 700;
+            color: var(--border);
+            line-height: 1;
+            margin-bottom: 20px;
+            display: block;
+        }
+        .pain-card h3 { color: var(--text); margin-bottom: 10px; }
+        .pain-card p { font-size: 0.9rem; }
+
+        @media (max-width: 768px) { .pain-grid { grid-template-columns: 1fr; gap: 16px; } }
+
+        /* ============================================================
+           SEZIONE 3 — COME FUNZIONA
+        ============================================================ */
+        .funziona { background: var(--white); }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 48px;
+            position: relative;
+        }
+        .steps::before {
+            content: '';
+            position: absolute;
+            top: 19px;
+            left: calc(16.66% + 30px);
+            right: calc(16.66% + 30px);
+            height: 1px;
+            background: var(--border);
+        }
+        .step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .step-num {
+            width: 38px; height: 38px;
+            border-radius: 50%;
+            background: var(--white);
+            border: 1.5px solid var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--navy);
+            letter-spacing: 0.02em;
+            margin-bottom: 28px;
+            position: relative;
+            z-index: 2;
+            transition: background 0.2s, color 0.2s;
+        }
+        .step:hover .step-num {
+            background: var(--navy);
+            color: #fff;
+        }
+        .step h3 { color: var(--text); margin-bottom: 12px; }
+        .step p { font-size: 0.9rem; }
+        .step-action { margin-top: 22px; }
+
+        @media (max-width: 768px) {
+            .steps { grid-template-columns: 1fr; gap: 40px; }
+            .steps::before { display: none; }
+        }
+
+        /* ============================================================
+           SEZIONE 4 — SERVIZI
+        ============================================================ */
+        .servizi { background: var(--off-white); }
+
+        .servizi-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 36px 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            transition: box-shadow 0.25s, transform 0.25s;
+        }
+        .card:hover {
+            box-shadow: 0 8px 36px var(--shadow);
+            transform: translateY(-3px);
+        }
+        .card-ico {
+            width: 44px; height: 44px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card h3 { color: var(--text); }
+        .card p { font-size: 0.88rem; flex: 1; }
+
+        @media (max-width: 840px) { .servizi-grid { grid-template-columns: 1fr; } }
+
+        /* ============================================================
+           SEZIONE 5 — PERCHÉ ZEVO
+        ============================================================ */
+        .perche { background: var(--white); }
+
+        .perche-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        .perche-text h2 { color: var(--text); margin-bottom: 18px; }
+        .perche-text > p { margin-bottom: 44px; }
+
+        .diff-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px 28px;
+        }
+        .diff-item { display: flex; flex-direction: column; gap: 8px; }
+        .diff-check {
+            width: 26px; height: 26px;
+            border: 1px solid var(--border);
+            border-radius: 3px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2px;
+            flex-shrink: 0;
+        }
+        .diff-item h3 { font-size: 0.9rem; color: var(--text); }
+        .diff-item p { font-size: 0.84rem; }
+
+        /* Immagine tecnici */
+        .perche-image {
+            overflow: hidden;
+            border-radius: 4px;
+        }
+        .perche-image img {
+            width: 100%;
+            height: 580px;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+        }
+
+        @media (max-width: 900px) {
+            .perche-inner { grid-template-columns: 1fr; gap: 48px; }
+            .perche-image img { height: 340px; object-position: center 20%; }
+        }
+        @media (max-width: 560px) { .diff-grid { grid-template-columns: 1fr; } }
+
+        /* ============================================================
+           SEZIONE 6 — FAQ
+        ============================================================ */
+        .faq { background: var(--off-white); }
+
+        .faq-list {
+            max-width: 740px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        .faq-item {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .faq-item.open {
+            box-shadow: 0 4px 20px var(--shadow);
+        }
+        .faq-btn {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 22px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            cursor: pointer;
+            text-align: left;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text);
+            transition: background 0.15s;
+        }
+        .faq-btn:hover { background: var(--off-white); }
+        .faq-toggle {
+            width: 26px; height: 26px;
+            flex-shrink: 0;
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--navy);
+            transition: transform 0.28s, background 0.2s, border-color 0.2s, color 0.2s;
+        }
+        .faq-item.open .faq-toggle {
+            transform: rotate(45deg);
+            background: var(--navy);
+            border-color: var(--navy);
+            color: #fff;
+        }
+        .faq-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.38s cubic-bezier(0.4,0,0.2,1);
+        }
+        .faq-item.open .faq-body { max-height: 320px; }
+        .faq-body-inner { padding: 0 24px 24px; }
+        .faq-body-inner p { font-size: 0.9rem; }
+
+        .faq-footer { text-align: center; margin-top: 52px; }
+        .faq-footer p { margin-bottom: 20px; }
+
+        /* ============================================================
+           SEZIONE 7 — CTA FINALE
+        ============================================================ */
+        .cta-finale {
+            background: var(--navy);
+            text-align: center;
+            padding: 120px 0 88px;
+        }
+        .cta-finale .eyebrow {
+            color: rgba(255,255,255,0.38);
+            justify-content: center;
+            display: flex;
+        }
+        .cta-finale .eyebrow::before { background: rgba(255,255,255,0.25); display: none; }
+        .cta-finale h2 {
+            font-family: 'Playfair Display', serif;
+            color: #FFFFFF;
+            font-size: clamp(2rem, 4vw, 3.1rem);
+            margin-bottom: 20px;
+        }
+        .cta-finale > .container > p {
+            color: rgba(255,255,255,0.5);
+            max-width: 440px;
+            margin: 0 auto 48px;
+            font-size: 1.03rem;
+        }
+
+        /* ============================================================
+           FOOTER
+        ============================================================ */
+        footer {
+            background: #060d1a;
+            padding: 36px 0;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .footer-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #FFFFFF;
+        }
+        .footer-links {
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap;
+        }
+        .footer-links a {
+            font-size: 0.78rem;
+            color: rgba(255,255,255,0.3);
+            transition: color 0.2s;
+        }
+        .footer-links a:hover { color: rgba(255,255,255,0.65); }
+        .footer-legal {
+            font-size: 0.74rem;
+            color: rgba(255,255,255,0.2);
+        }
+
+        /* ============================================================
+           ANIMAZIONI
+        ============================================================ */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-up.visible { opacity: 1; transform: translateY(0); }
+        .fade-up.d1 { transition-delay: 0.07s; }
+        .fade-up.d2 { transition-delay: 0.17s; }
+        .fade-up.d3 { transition-delay: 0.27s; }
+
+        /* Divisore decorativo */
+        .divider {
+            width: 100%;
+            height: 1px;
+            background: var(--border);
+        }
+
+        /* ============================================================
+           RESPONSIVE — TABLET (max 1024px)
+        ============================================================ */
+        @media (max-width: 1024px) {
+            .hero-inner { gap: 48px; }
+            .hero-visual img { height: 520px; }
+            .perche-inner { gap: 52px; }
+        }
+
+        /* ============================================================
+           RESPONSIVE — MOBILE GRANDE (max 768px)
+        ============================================================ */
+        @media (max-width: 768px) {
+            /* Riduce padding container su mobile */
+            .container { padding: 0 20px; }
+
+            /* Sezioni più compatte */
+            section { padding: 64px 0; }
+            .section-head { margin-bottom: 44px; }
+
+            /* Hero: nasconde immagine, tutto centrato */
+            .hero-inner {
+                grid-template-columns: 1fr;
+                gap: 36px;
+                padding: 40px 0 56px;
+                min-height: auto;
+            }
+            .hero-text { text-align: center; }
+            .hero-text > p { max-width: 100%; margin-left: auto; margin-right: auto; }
+            .hero-actions { justify-content: center; }
+            .hero-stats { justify-content: center; gap: 28px; }
+            .hero-visual img {
+                height: 62vw;
+                min-height: 240px;
+                max-height: 380px;
+            }
+
+            /* Steps verticali */
+            .steps { grid-template-columns: 1fr; gap: 36px; }
+            .steps::before { display: none; }
+
+            /* Pain cards in colonna */
+            .pain-grid { grid-template-columns: 1fr; gap: 14px; }
+
+            /* Servizi in colonna */
+            .servizi-grid { grid-template-columns: 1fr; gap: 14px; }
+
+            /* Perché Zevo: immagine sopra, testo sotto */
+            .perche-inner { grid-template-columns: 1fr; gap: 40px; }
+            .perche-image { order: -1; }
+            .perche-image img { height: 55vw; min-height: 220px; max-height: 320px; object-position: center 15%; }
+            .diff-grid { grid-template-columns: 1fr 1fr; gap: 24px 20px; }
+
+            /* CTA finale */
+            .cta-finale { padding: 80px 0 64px; }
+
+            /* Footer: in colonna */
+            .footer-inner {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
+            }
+            .footer-links { gap: 20px; }
+        }
+
+        /* ============================================================
+           RESPONSIVE — TELEFONO PICCOLO (max 480px)
+        ============================================================ */
+        @media (max-width: 480px) {
+            .container { padding: 0 16px; }
+            section { padding: 52px 0; }
+
+            h1 { font-size: 2.1rem; }
+            h2 { font-size: 1.75rem; }
+
+            /* Nav: nasconde anche il testo del pulsante, lascia solo dots */
+            .nav { padding: 14px 0; }
+            .nav.scrolled { padding: 10px 0; }
+
+            /* Hero compatto */
+            .hero { padding-top: 72px; }
+            .hero-inner { padding: 32px 0 48px; gap: 28px; }
+            .hero-stats { gap: 20px; }
+            .hero-stats .stat strong { font-size: 1.5rem; }
+
+            /* Bottoni a larghezza piena nel hero */
+            .hero-actions { flex-direction: column; align-items: stretch; }
+            .hero-actions .btn { justify-content: center; }
+            .hero-link { justify-content: center; }
+
+            /* Card padding ridotto */
+            .pain-card { padding: 26px 20px; }
+            .card { padding: 26px 20px; }
+            .pain-num { font-size: 2rem; }
+
+            /* Griglia 2x2 perché Zevo → 1 colonna su schermi molto piccoli */
+            .diff-grid { grid-template-columns: 1fr; gap: 20px; }
+
+            /* FAQ */
+            .faq-btn { padding: 18px 18px; font-size: 0.88rem; }
+            .faq-body-inner { padding: 0 18px 20px; }
+
+            /* Step numero centrato */
+            .step-num { margin-bottom: 20px; }
+
+            /* CTA finale compatta */
+            .cta-finale h2 { font-size: 1.9rem; }
+            .cta-finale .btn.lg { padding: 16px 28px; font-size: 0.9rem; width: 100%; justify-content: center; }
+
+            /* Footer */
+            .footer-legal { font-size: 0.7rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ================================================================
+     FLOATING WHATSAPP
+================================================================ -->
+<a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+   class="float-wa" target="_blank" rel="noopener" aria-label="Scrivi a Zevo su WhatsApp">
+    <span class="float-tip">Scrivi su WhatsApp</span>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a7.64 7.64 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.875 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zm-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884zm8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </svg>
+</a>
+
+<!-- ================================================================
+     NAV
+================================================================ -->
+<nav class="nav" id="navbar">
+    <div class="container">
+        <div class="nav-inner">
+            <a href="#" class="logo">Zevo<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#come-funziona">Come funziona</a></li>
+                <li><a href="#servizi">Servizi</a></li>
+                <li><a href="#perche-zevo">Perché Zevo</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+               class="btn" target="_blank" rel="noopener"
+               style="font-size:0.82rem; padding:11px 20px;">
+                <span class="wa-dot"></span>
+                Preventivo gratuito
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- ================================================================
+     SEZIONE 1 — HERO
+================================================================ -->
+<section class="hero" id="hero">
+    <div class="container">
+        <div class="hero-inner">
+
+            <!-- Testo -->
+            <div class="hero-text">
+                <div class="eyebrow">Specialisti installazione wallbox</div>
+                <h1>
+                    Installazione wallbox<br>
+                    <em>professionale.</em><br>
+                    Ricarichi a casa<br>già da domani.
+                </h1>
+                <p>Zevo si occupa esclusivamente di installare wallbox per privati, condomini e aziende. Nessun generalista: solo esperti di ricarica elettrica, ogni giorno.</p>
+                <div class="hero-actions">
+                    <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+                       class="btn" target="_blank" rel="noopener">
+                        <span class="wa-dot"></span>
+                        Richiedi preventivo gratuito
+                    </a>
+                    <a href="#come-funziona" class="hero-link">
+                        Come funziona
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>100%</strong>
+                        <span>Solo wallbox</span>
+                    </div>
+                    <div class="stat">
+                        <strong>1 giorno</strong>
+                        <span>Installazione</span>
+                    </div>
+                    <div class="stat">
+                        <strong>Gratuito</strong>
+                        <span>Sopralluogo</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Immagine hero: garage con wallbox e auto in ricarica -->
+            <div class="hero-visual">
+                <img
+                    src="Gemini_Generated_Image_lemrqwlemrqwlemr.png"
+                    alt="Wallbox installata in un garage moderno con auto elettrica in ricarica"
+                    loading="eager"
+                >
+                <div class="hero-img-tag">
+                    <span class="dot"></span>
+                    <span>Ricarica in corso</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================================================================
+     SEZIONE 2 — IL PROBLEMA
+================================================================ -->
+<section class="problema" id="problema">
+    <div class="container">
+        <div class="section-head center">
+            <div class="eyebrow centered">Il punto di partenza</div>
+            <h2>Hai comprato un'auto elettrica.<br>E adesso?</h2>
+            <p>La maggior parte di chi acquista un'auto elettrica non sa come ricaricarla bene a casa. Questi sono i tre problemi che sentiamo più spesso.</p>
+        </div>
+
+        <div class="pain-grid">
+
+            <div class="pain-card fade-up d1">
+                <span class="pain-num">01</span>
+                <h3>Ricaricare con la presa di casa è troppo lento</h3>
+                <p>Con una normale presa Schuko servono 20–30 ore per una ricarica completa. Non è una soluzione: è un compromesso. Una wallbox riduce i tempi a 4–6 ore.</p>
+            </div>
+
+            <div class="pain-card fade-up d2">
+                <span class="pain-num">02</span>
+                <h3>Non sai se il tuo impianto regge il carico</h3>
+                <p>Un'auto elettrica assorbe molta corrente in modo continuativo. Senza una verifica professionale, ricaricare su impianti inadeguati può causare blackout o rischi per la sicurezza.</p>
+            </div>
+
+            <div class="pain-card fade-up d3">
+                <span class="pain-num">03</span>
+                <h3>Non sai da chi andare né da dove iniziare</h3>
+                <p>Decine di modelli, pratiche da sbrigare, permessi condominiali. Orientarsi da soli è complesso. Un esperto dedicato cambia tutto: sceglie lui per te, poi pensa a tutto.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     SEZIONE 3 — COME FUNZIONA
+================================================================ -->
+<section class="funziona" id="come-funziona">
+    <div class="container">
+        <div class="section-head center">
+            <div class="eyebrow centered">Il nostro processo</div>
+            <h2>Tre passi. Zero stress.</h2>
+            <p>Gestiamo tutto dalla prima chiamata al collaudo finale. Tu pensi solo a guidare.</p>
+        </div>
+
+        <div class="steps">
+
+            <div class="step fade-up d1">
+                <div class="step-num">01</div>
+                <h3>Ci scrivi su WhatsApp</h3>
+                <p>Mandaci un messaggio. Ti rispondiamo in pochi minuti, capiamo la tua situazione e ti orientiamo subito. Nessun modulo, nessun call center, nessuna attesa.</p>
+                <div class="step-action">
+                    <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+                       class="btn-ghost" target="_blank" rel="noopener">
+                        <span class="wa-dot"></span>
+                        Scrivici ora
+                    </a>
+                </div>
+            </div>
+
+            <div class="step fade-up d2">
+                <div class="step-num">02</div>
+                <h3>Sopralluogo gratuito</h3>
+                <p>Un nostro tecnico viene da te, valuta l'impianto e ti consegna un preventivo dettagliato senza costi e senza impegno. Tutto chiaro, nero su bianco, prima di decidere.</p>
+            </div>
+
+            <div class="step fade-up d3">
+                <div class="step-num">03</div>
+                <h3>Installiamo. Tu collaudi.</h3>
+                <p>Installiamo la wallbox in giornata e rilasciamo tutta la documentazione tecnica obbligatoria. Prima di andarcene, tutto deve funzionare alla perfezione. Poi rimaniamo disponibili.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================================================================
+     SEZIONE 4 — SERVIZI
+================================================================ -->
+<section class="servizi" id="servizi">
+    <div class="container">
+        <div class="section-head center">
+            <div class="eyebrow centered">I nostri servizi</div>
+            <h2>Una wallbox per ogni esigenza</h2>
+            <p>Garage privato, condominio o parcheggio aziendale: abbiamo la soluzione giusta. Sempre installata a regola d'arte, sempre garantita.</p>
+        </div>
+
+        <div class="servizi-grid">
+
+            <!-- Privati -->
+            <div class="card fade-up d1">
+                <div class="card-ico">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A3A6B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9 22 9 12 15 12 15 22"/>
+                    </svg>
+                </div>
+                <h3>Wallbox per privati</h3>
+                <p>Hai un garage o un posto auto? Installiamo la wallbox più adatta alla tua auto e al tuo impianto. Ricarica sicura, veloce, certificata. Smetti di dipendere dalle colonnine pubbliche.</p>
+                <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+                   class="btn-ghost" target="_blank" rel="noopener" style="align-self:flex-start; margin-top:8px;">
+                    <span class="wa-dot"></span>
+                    Chiedi un preventivo
+                </a>
+            </div>
+
+            <!-- Condomini -->
+            <div class="card fade-up d2">
+                <div class="card-ico">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A3A6B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="2" width="16" height="20" rx="2"/>
+                        <path d="M9 22v-4h6v4"/>
+                        <line x1="9" y1="7" x2="9.01" y2="7"/><line x1="12" y1="7" x2="12.01" y2="7"/>
+                        <line x1="15" y1="7" x2="15.01" y2="7"/>
+                        <line x1="9" y1="12" x2="9.01" y2="12"/><line x1="12" y1="12" x2="12.01" y2="12"/>
+                        <line x1="15" y1="12" x2="15.01" y2="12"/>
+                    </svg>
+                </div>
+                <h3>Wallbox per condomini</h3>
+                <p>Vivere in condominio non è un ostacolo. Gestiamo le pratiche condominiali, la ripartizione dei costi energetici e l'installazione di impianti condivisi o dedicati. Tutto in regola.</p>
+                <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+                   class="btn-ghost" target="_blank" rel="noopener" style="align-self:flex-start; margin-top:8px;">
+                    <span class="wa-dot"></span>
+                    Chiedi un preventivo
+                </a>
+            </div>
+
+            <!-- Aziende -->
+            <div class="card fade-up d3">
+                <div class="card-ico">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A3A6B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="1" y="3" width="15" height="13" rx="2"/>
+                        <path d="M16 8h5l3 3v4h-8V8z"/>
+                        <circle cx="5.5" cy="18.5" r="2.5"/>
+                        <circle cx="18.5" cy="18.5" r="2.5"/>
+                    </svg>
+                </div>
+                <h3>Wallbox per aziende</h3>
+                <p>Stai elettrificando la flotta o vuoi offrire la ricarica ai dipendenti? Installiamo sistemi multipli con gestione remota e reportistica dei consumi. Scalabile su qualsiasi parcheggio.</p>
+                <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+                   class="btn-ghost" target="_blank" rel="noopener" style="align-self:flex-start; margin-top:8px;">
+                    <span class="wa-dot"></span>
+                    Chiedi un preventivo
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     SEZIONE 5 — PERCHÉ ZEVO
+================================================================ -->
+<section class="perche" id="perche-zevo">
+    <div class="container">
+        <div class="perche-inner">
+
+            <!-- Immagine tecnici — sinistra -->
+            <div class="perche-image fade-up d1">
+                <img
+                    src="Gemini_Generated_Image_8y9ky98y9ky98y9k%20(1).png"
+                    alt="Tecnici Zevo durante l'installazione professionale di una wallbox"
+                    loading="lazy"
+                >
+            </div>
+
+            <!-- Testo — destra -->
+            <div class="perche-text fade-up d2">
+                <div class="eyebrow">Perché sceglierci</div>
+                <h2>Non facciamo altro.<br>Solo wallbox.</h2>
+                <p>Ci sono tanti elettricisti generici. Noi facciamo una cosa sola: installare wallbox. Questa specializzazione ci rende più veloci, più precisi e più aggiornati di chiunque altro.</p>
+
+                <div class="diff-grid">
+
+                    <div class="diff-item">
+                        <div class="diff-check">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1A3A6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </div>
+                        <h3>Specializzazione esclusiva</h3>
+                        <p>Zero distrazioni. Conosciamo ogni modello, ogni normativa, ogni caso complesso.</p>
+                    </div>
+
+                    <div class="diff-item">
+                        <div class="diff-check">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1A3A6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </div>
+                        <h3>Installazione in giornata</h3>
+                        <p>Senza attese. Lavoriamo in modo rapido e ordinato. In un giorno sei operativo.</p>
+                    </div>
+
+                    <div class="diff-item">
+                        <div class="diff-check">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1A3A6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </div>
+                        <h3>Materiali certificati CE</h3>
+                        <p>Solo componenti certificati. Garanzia inclusa sul prodotto e sull'installazione.</p>
+                    </div>
+
+                    <div class="diff-item">
+                        <div class="diff-check">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1A3A6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </div>
+                        <h3>Assistenza post-installazione</h3>
+                        <p>Non spariremo. Siamo raggiungibili per qualsiasi domanda, senza scadenze.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================================================================
+     SEZIONE 6 — FAQ
+================================================================ -->
+<section class="faq" id="faq">
+    <div class="container">
+        <div class="section-head center">
+            <div class="eyebrow centered">Domande frequenti</div>
+            <h2>Le domande che ci fanno<br>sempre tutti</h2>
+            <p>Risposte vere, brevi, senza giri di parole. Non trovi quello che cerchi? Scrivici su WhatsApp.</p>
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-btn" aria-expanded="false">
+                    <span>Quanto costa installare una wallbox?</span>
+                    <div class="faq-toggle">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                        </svg>
+                    </div>
+                </button>
+                <div class="faq-body">
+                    <div class="faq-body-inner">
+                        <p>Il costo dipende dalla wallbox scelta (dai 300€ a oltre 1.000€) e dalla complessità dell'impianto. Un'installazione standard per privati si aggira tra i 500€ e i 1.200€ chiavi in mano, tutto incluso. Il sopralluogo è gratuito: ti diciamo il prezzo esatto prima di iniziare, senza sorprese.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-btn" aria-expanded="false">
+                    <span>Serve un elettricista certificato per installare una wallbox?</span>
+                    <div class="faq-toggle">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                        </svg>
+                    </div>
+                </button>
+                <div class="faq-body">
+                    <div class="faq-body-inner">
+                        <p>Sì, è obbligatorio per legge. L'installazione deve essere eseguita da un elettricista abilitato, che rilasci la Dichiarazione di Conformità (DiCo). Tutti i nostri tecnici sono abilitati e forniscono tutta la documentazione necessaria a fine lavori, pronta per assicurazione e gestore di rete.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-btn" aria-expanded="false">
+                    <span>Posso installare una wallbox in condominio?</span>
+                    <div class="faq-toggle">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                        </svg>
+                    </div>
+                </button>
+                <div class="faq-body">
+                    <div class="faq-body-inner">
+                        <p>Sì. La legge italiana (art. 1122-bis c.c. e D.Lgs. 199/2021) ti garantisce il diritto di installare una wallbox nel tuo posto auto condominiale senza che l'assemblea possa vietartelo. Serve solo una comunicazione scritta all'amministratore con 30 giorni di preavviso. Gestiamo noi tutta la pratica.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-btn" aria-expanded="false">
+                    <span>Quanto tempo ci vuole per l'installazione?</span>
+                    <div class="faq-toggle">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                        </svg>
+                    </div>
+                </button>
+                <div class="faq-body">
+                    <div class="faq-body-inner">
+                        <p>In una situazione standard — garage privato con impianto già adeguato — l'installazione richiede 3–5 ore. In giornata. Se l'impianto necessita di un potenziamento o c'è un percorso cavi complesso, può servire un secondo giorno. Te lo diciamo sempre nel preventivo scritto, prima di iniziare.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-btn" aria-expanded="false">
+                    <span>Il bonus wallbox 2025 è ancora attivo?</span>
+                    <div class="faq-toggle">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                        </svg>
+                    </div>
+                </button>
+                <div class="faq-body">
+                    <div class="faq-body-inner">
+                        <p>Le agevolazioni cambiano ogni anno. Attualmente esistono detrazioni IRPEF (50% in caso di ristrutturazione, 19% in altri casi) e in alcune regioni contributi aggiuntivi. Al momento del sopralluogo ti aggiorniamo sulla situazione reale e ti aiutiamo a capire a cosa hai diritto prima di decidere.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="faq-footer">
+            <p>Hai altre domande? Scrivici, rispondiamo in pochi minuti.</p>
+            <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+               class="btn" target="_blank" rel="noopener">
+                <span class="wa-dot"></span>
+                Scrivici su WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     SEZIONE 7 — CTA FINALE
+================================================================ -->
+<section class="cta-finale">
+    <div class="container">
+        <div class="eyebrow" style="color:rgba(255,255,255,0.35); display:flex; justify-content:center; margin-bottom:20px;">
+            Pronto per la tua wallbox?
+        </div>
+        <h2>Ricarica a casa tua.<br>Da domani.</h2>
+        <p>Un messaggio su WhatsApp è tutto quello che serve per iniziare. Sopralluogo gratuito, preventivo chiaro, installazione in giornata.</p>
+        <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox."
+           class="btn white lg" target="_blank" rel="noopener">
+            <span style="width:8px;height:8px;background:#25D366;border-radius:50%;flex-shrink:0;"></span>
+            Richiedi il tuo preventivo gratuito
+        </a>
+    </div>
+</section>
+
+<!-- ================================================================
+     FOOTER
+================================================================ -->
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-logo">Zevo.</div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+                <a href="https://wa.me/393284177952?text=Ciao%20Zevo%2C%20vorrei%20un%20preventivo%20gratuito%20per%20l%27installazione%20di%20una%20wallbox." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+            <div class="footer-legal">P.IVA 00000000000 &nbsp;·&nbsp; © 2025 Zevo &nbsp;·&nbsp; Tutti i diritti riservati</div>
+        </div>
+    </div>
+</footer>
+
+<!-- ================================================================
+     JAVASCRIPT — Nav scroll · FAQ accordion · Animazioni scroll
+================================================================ -->
+<script>
+    /* Nav sticky */
+    const nav = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        nav.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    /* FAQ accordion */
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => {
+                i.classList.remove('open');
+                i.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+            });
+            if (!isOpen) {
+                item.classList.add('open');
+                btn.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+
+    /* Fade-up al scroll */
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+            if (e.isIntersecting) {
+                e.target.classList.add('visible');
+                observer.unobserve(e.target);
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
